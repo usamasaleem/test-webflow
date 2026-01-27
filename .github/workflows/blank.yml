@@ -1,0 +1,21 @@
+name: Webflow Site Published
+
+on:
+  workflow_dispatch:  # Triggers manually or from webhook
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v2
+        
+      - name: Run a custom script (e.g., deploy, build, or any task)
+        run: echo "Webflow site published. Triggering further actions..."
+
+      # Example of a deployment script (replace with actual steps)
+      - name: Deploy to Server
+        run: |
+          echo "Deploying to production server..."
+          # Add your deployment command here, e.g., `npm run deploy`
